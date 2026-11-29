@@ -1,4 +1,4 @@
-const CACHE = 'em-toolkit-v17';
+const CACHE = 'em-toolkit-v18';
 
 // Precache the full set of pages + assets needed for offline bedside use.
 const ASSETS = [
